@@ -4,7 +4,7 @@
 
 Haiku can easily be installed several ways utilizing pre-built images from the Haiku website, or images resulting from the compilation process below.
 
-## [[Virtualizing Haiku]]
+## [[Virtualizing Haiku|Virtualizing]]
 
 Installing Haiku in a virtual machine is a bit easier than just installing it on a regular PC, but for those not familiar with virtual machines, it can be a bit confusing.
 
