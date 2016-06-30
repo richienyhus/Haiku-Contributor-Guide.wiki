@@ -1,6 +1,6 @@
 # Haiku Contributor Guide
 
-## [[Installing Haiku]]
+## [[Installing Haiku|Installing]]
 
 Haiku can easily be installed several ways utilizing pre-built images from the Haiku website, or images resulting from the compilation process below.
 
