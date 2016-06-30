@@ -1,4 +1,3 @@
-# Booting Haiku
 The purpose of this guide is to discuss the steps needed to boot Haiku, from modifying the boot sector, to configuring (and possibly installing) a boot manager. For an overview of the various booting options available to Haiku, please check out this page of the Haiku User Guide.
 ## Using makebootable
 
