@@ -21,9 +21,9 @@ Setting up your build environment
 building from external object directory
 build profiles, UserBuildConfig
 
-Using Jam
+## Using Jam
 
-## Using the Jam compilation tool to effectively and efficiently build Haiku
+Using the Jam compilation tool to effectively and efficiently build Haiku
 
 ## Compiling Haiku
 
