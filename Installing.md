@@ -1,17 +1,18 @@
 Haiku can easily be installed several ways utilizing pre-built images from the Haiku website.
 
-Burning the Haiku CD
+## Burning the Haiku CD
 
-Preparing partitions
+## Preparing partitions
 
-Using Ultimate Boot CD to load Ranish Partition manager
+## Using Ultimate Boot CD to load Ranish Partition manager
 
-Installing from Image File
+## Installing from Image File
 
 To USB
 To Disk
 To VirtualBox
-Installing from Source
+
+## Installing from Source
 
 To Physical Disk
 To ISO Image File
